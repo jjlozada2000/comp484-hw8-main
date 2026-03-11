@@ -1,0 +1,151 @@
+/* Color Palette
+# - rgb(202, 202, 170)
+# - rgb(238, 197, 132)
+# - rgb(200, 171, 131)
+# - rgb(85, 134, 140)
+# - rgb(127, 99, 110)
+*/
+
+html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+/* Global styles */
+body {
+    font-family: 'Syne', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #222;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.2em;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 0.5em;
+    margin-top: 0;
+}
+
+.content-wrap {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 50px;
+    overflow: hidden;
+}
+
+.column-narrow {
+    width: 30%;
+    float: left;
+    padding-right: 3%;
+    min-height: 175px;
+}
+
+.column-wide {
+    width: 70%;
+    float: left;
+    min-height: 225px;
+}
+
+/* Navigation */
+.site-nav {
+    background: rgb(127, 99, 110);
+    text-align: center;
+    padding: 15px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.site-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.site-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Header and Footer */
+.header-bg {
+    background: rgb(202, 202, 170);
+}
+
+header h1,
+header h2 {
+    margin-top: 0;
+}
+
+.profile-img {
+    border-radius: 50%;
+    max-width: 100%;
+    height: auto;
+}
+
+.contact {
+    background: rgb(85, 134, 140);
+    text-align: center;
+    color: white;
+}
+
+.contact-info a {
+    padding: 10px;
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.contact-info i {
+    margin-right: 6px;
+}
+
+/* Work Experience */
+.work-history {
+    background: rgb(238, 197, 132);
+}
+
+/* Education */
+.education-bg {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+        url("/images/resume-bg.jpg") center/cover no-repeat;
+    color: white;
+}
+
+/* Responsive */
+@media screen and (max-width: 800px) {
+    .column-narrow,
+    .column-wide {
+        width: 100%;
+        float: none;
+        min-height: auto;
+    }
+
+    .profile-img {
+        display: block;
+        margin: 0 auto 20px;
+        width: 220px;
+    }
+
+    .content-wrap {
+        padding: 30px 20px;
+    }
+
+    .site-nav a {
+        margin: 8px;
+    }
+}
