@@ -123,6 +123,7 @@ header h2 {
     background:
         linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
         url("/images/resume-bg.jpg") center/cover no-repeat;
+    background-image: url('/images/background.jpg');
     color: white;
 }
 
